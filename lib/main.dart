@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:ws_manager/screen/home.dart';
-
+import 'package:ws_manager/screen/list_documents.dart';
+import 'package:ws_manager/screen/login.dart';
+import 'package:ws_manager/screen/realtime_screen.dart';
+import 'package:ws_manager/screen/splash.dart';
 
 void main() {
   runApp(const MyApp());
@@ -12,12 +15,12 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false, // hilangkan banner debug
+      debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        fontFamily: 'Inter', // pasang font Inter dari pubspec.yaml
-        scaffoldBackgroundColor: const Color(0xFFFAFAFA), // putih agak soft
+        fontFamily: 'Inter',
+        scaffoldBackgroundColor: const Color(0xFFFAFAFA),
       ),
-      home: const HomeScreen(),
+      home: SplashScreen(),
     );
   }
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:ws_manager/screen/home.dart';
+import 'package:ws_manager/screen/profile.dart';
 import 'package:ws_manager/widget/approval_list.dart';
 import 'package:ws_manager/widget/bottom_navigation.dart';
 import 'package:ws_manager/widget/dashboard.dart';
@@ -16,7 +17,7 @@ class ApprovalCategory extends StatelessWidget {
         child: SingleChildScrollView(
           child: Column(
             children: [
-              // 🔹 Bungkus header & dashboard pakai Stack
+              // 🔹 Header & dashboard
               Stack(
                 clipBehavior: Clip.none,
                 children: [
@@ -72,22 +73,12 @@ class ApprovalCategory extends StatelessWidget {
                 ],
               ),
 
-              // 🔹 Tambahin jarak biar konten bawah gak ketiban Dashboard
               const SizedBox(height: 80),
 
-              // 🔹 Approval list widget
-              Padding(
-                padding: const EdgeInsets.all(20),
-                child: ApprovalListWidget(
-                  items: [
-                    "Quotation",
-                    "Purchase Order",
-                    "Invoice",
-                    "Leave Request",
-                    "Leave Request",
-                    "Leave Request",
-                  ],
-                ),
+              // 🔹 Approval list widget (tanpa data dummy)
+              const Padding(
+                padding: EdgeInsets.all(20),
+                child: ApprovalListWidget(),
               ),
             ],
           ),
@@ -109,7 +100,7 @@ class ApprovalCategory extends StatelessWidget {
           } else if (i == 2) {
             Navigator.pushReplacement(
               context,
-              MaterialPageRoute(builder: (_) => const ApprovalCategory()),
+              MaterialPageRoute(builder: (_) => const ProfileScreen()),
             );
           }
         },

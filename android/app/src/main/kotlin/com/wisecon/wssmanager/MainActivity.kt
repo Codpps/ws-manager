@@ -1,4 +1,4 @@
-package com.example.ws_manager
+package com.wisecon.wssmanager
 
 import io.flutter.embedding.android.FlutterActivity
 
